@@ -1,0 +1,8 @@
+int first, second:
+display("Enter the first whole number: "):
+verify(%first = int):
+display("Enter the second whole number: "):
+verify(%second = int):
+doub average = (first + second) / 2:
+display("The average is: " @average):
+

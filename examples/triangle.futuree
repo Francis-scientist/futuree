@@ -1,0 +1,7 @@
+doub base, height:
+display("Enter the base: "):
+verify(%base = doub):
+display("Enter the height: "):
+verify(%height = doub):
+doub area = 1/2 * base * height:
+display("Area of the triangle is: " @area):

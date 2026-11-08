@@ -1,0 +1,3 @@
+display("Welcome to Futuree!"):
+display("Write a statement, end it with a colon, and run it."):
+
